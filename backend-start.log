@@ -1,0 +1,58 @@
+
+> job-tracker-backend@1.0.0 start
+> node src/server.js
+
+MongoDB connected
+API running on port 5000
+[0mGET /api/health [32m200[0m 12.815 ms - 43[0m
+[0mPOST /api/auth/login [31m500[0m 13.986 ms - 443[0m
+[0mPOST /api/auth/login [31m500[0m 8.123 ms - 443[0m
+[0mPOST /api/auth/signup [32m201[0m 593.397 ms - 270[0m
+[0mGET /api/resumes [32m200[0m 56.626 ms - 2[0m
+[0mGET /api/jobs [32m200[0m 52.234 ms - 2[0m
+[0mGET /api/jobs/insights [32m200[0m 67.208 ms - 103[0m
+[0mGET /api/jobs/analytics [32m200[0m 117.831 ms - 226[0m
+[0mPOST /api/jobs [32m201[0m 45.615 ms - 286[0m
+[0mGET /api/jobs [32m200[0m 47.840 ms - 288[0m
+[0mGET /api/jobs/insights [32m200[0m 39.563 ms - 217[0m
+[0mGET /api/jobs/analytics [32m200[0m 67.982 ms - 370[0m
+[0mGET /api/resumes [36m304[0m 27.555 ms - -[0m
+[0mGET /api/jobs [36m304[0m 42.492 ms - -[0m
+[0mPATCH /api/jobs/69e50e1c7e264249801180e8 [32m200[0m 56.582 ms - 284[0m
+[0mGET /api/jobs [32m200[0m 14.097 ms - 286[0m
+[0mPATCH /api/jobs/69e50e1c7e264249801180e8 [32m200[0m 18.343 ms - 286[0m
+[0mGET /api/jobs [32m200[0m 14.997 ms - 288[0m
+[0mPATCH /api/jobs/69e50e1c7e264249801180e8 [32m200[0m 17.085 ms - 282[0m
+[0mGET /api/jobs [32m200[0m 14.285 ms - 284[0m
+[0mPATCH /api/jobs/69e50e1c7e264249801180e8 [32m200[0m 16.872 ms - 286[0m
+[0mGET /api/jobs [32m200[0m 17.379 ms - 288[0m
+[0mGET /api/jobs/analytics [36m304[0m 32.284 ms - -[0m
+[0mGET /api/jobs [36m304[0m 24.408 ms - -[0m
+[0mGET /api/reminders [32m200[0m 38.850 ms - 2[0m
+[0mGET /api/resumes [36m304[0m 14.537 ms - -[0m
+[0mGET /api/resumes [36m304[0m 45.766 ms - -[0m
+[0mGET /api/resumes [36m304[0m 23.581 ms - -[0m
+[0mGET /api/resumes [36m304[0m 17.438 ms - -[0m
+[0mGET /api/resumes [36m304[0m 17.351 ms - -[0m
+[0mGET /api/resumes [36m304[0m 17.291 ms - -[0m
+[0mGET /api/resumes [36m304[0m 60.787 ms - -[0m
+[0mGET /api/jobs [36m304[0m 65.682 ms - -[0m
+[0mGET /api/jobs/insights [36m304[0m 60.732 ms - -[0m
+[0mGET /api/jobs/analytics [36m304[0m 82.176 ms - -[0m
+[0mGET /api/resumes [36m304[0m 26.100 ms - -[0m
+[0mGET /api/jobs [36m304[0m 43.059 ms - -[0m
+[0mGET /api/jobs/analytics [36m304[0m 32.226 ms - -[0m
+[0mGET /api/resumes [36m304[0m 16.776 ms - -[0m
+[0mGET /api/resumes [36m304[0m 50.096 ms - -[0m
+[0mGET /api/jobs [36m304[0m 61.690 ms - -[0m
+[0mGET /api/jobs/insights [36m304[0m 50.359 ms - -[0m
+[0mGET /api/jobs/analytics [36m304[0m 74.054 ms - -[0m
+[0mPOST /api/auth/signup [32m201[0m 488.146 ms - 274[0m
+[0mGET /api/resumes [36m304[0m 29.669 ms - -[0m
+[0mGET /api/jobs [32m200[0m 28.102 ms - 2[0m
+[0mGET /api/jobs/insights [32m200[0m 24.694 ms - 103[0m
+[0mGET /api/jobs/analytics [32m200[0m 36.830 ms - 226[0m
+[0mGET /api/resumes [36m304[0m 36.759 ms - -[0m
+[0mGET /api/jobs/insights [36m304[0m 29.067 ms - -[0m
+[0mGET /api/jobs [36m304[0m 46.033 ms - -[0m
+[0mGET /api/jobs/analytics [36m304[0m 72.647 ms - -[0m
